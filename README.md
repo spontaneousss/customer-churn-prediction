@@ -142,7 +142,7 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/01_EDA_and_Preproc
 ```bash
 streamlit run app/app.py
 ```
-Fill in a customer's details (or click a sample profile) and hit **Predict churn**.
+Fill in customer's details (or click a sample profile) and hit **Predict churn**.
 
 ---
 
